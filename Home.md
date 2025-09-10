@@ -1,1 +1,4 @@
+
+<img width="872" height="641" alt="image" src="https://github.com/user-attachments/assets/43bcddde-ac5e-402b-abeb-018030f4f662" />
+
 ### [[Milestone 1 - Hypervisor Setup]]
