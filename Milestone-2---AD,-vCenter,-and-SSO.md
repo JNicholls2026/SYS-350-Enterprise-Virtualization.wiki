@@ -41,3 +41,8 @@ powercfg -setactive 8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c
 <img width="669" height="330" alt="{042373BF-C7E8-44F8-AF13-3FE9B8ECE4FA}" src="https://github.com/user-attachments/assets/63239321-210c-4722-9438-ecd7f8db553a" />
 <img width="602" height="229" alt="{215F080A-E9B6-4510-AE49-D04AD75AA4E6}" src="https://github.com/user-attachments/assets/4abb24bd-f903-4587-8a86-273da7ddacad" />
 <img width="789" height="276" alt="{C6C4137C-3931-46C7-B173-8CD34A4117D5}" src="https://github.com/user-attachments/assets/91344853-0902-4770-b6c5-99e81de77d7b" />
+<img width="959" height="216" alt="{F7F51785-E655-4401-8329-29D28D82E565}" src="https://github.com/user-attachments/assets/d9f25baf-f592-4c1c-a8f4-3e02868bc080" />
+<img width="925" height="140" alt="image" src="https://github.com/user-attachments/assets/fcd66ae6-42c5-4893-9f11-7204b6ddf563" />
+<img width="703" height="442" alt="{3A4B22A3-6F16-435B-9593-36FABAC5DC8A}" src="https://github.com/user-attachments/assets/71753804-8175-41a4-9c53-9091dd458539" />
+<img width="944" height="383" alt="{A9649B6E-7242-4B45-9969-FD3A7006E14D}" src="https://github.com/user-attachments/assets/b1ba2236-928b-46b0-9725-740e548b844e" />
+<img width="863" height="198" alt="{BBB19915-07CE-40AC-8A54-317329A4F5EC}" src="https://github.com/user-attachments/assets/9d74a2ac-cd17-4e35-9ef8-aab10d045c25" />
