@@ -31,7 +31,7 @@ Get-ADGroupMember -Identity "Enterprise Admins" | Select-Object Name, SamAccount
 
 **Fully Qualified Domain Name**
 
-When installing vCenter, I left the Fully Qualified Domain Name blank because it was abreviated to FQDN. DO NOT DO THIS.
+When installing vCenter, I left the Fully Qualified Domain Name blank because it was abreviated to FQDN. **DO NOT DO THIS**.
 
 Because of this, I could not join it to the domain. It sounds obvious now but this was my first time doing this and it was listed as optional and since I didn't know what "FQDN" was, I left it blank.
 
