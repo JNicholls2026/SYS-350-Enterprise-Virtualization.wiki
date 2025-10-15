@@ -2,27 +2,27 @@
 
 ### Important Commands Used:
 
-Add A Record in AD
+**Add A Record in AD**
 ```
 Add-DnsServerResourceRecordA -Name "HOSTNAME" -ZoneName "DOMAIN NAME" -IPv4Address "10.0.17.5"
 ```
 
-Show all A records in AD
+**Show all A records in AD**
 ```
 Get-DnsServerResourceRecord -ZoneName DOMAIN NAME -RRType a
 ```
 
-Show AD group memberships
+**Show AD group memberships**
 ```
 Get-ADUser jnicholls-adm | Get-ADPrincipalGroupMembership | Select-Object name
 ```
 
-Show all AD Domain Admins
+**Show all AD Domain Admins**
 ```
 Get-ADGroupMember -Identity "Domain Admins" | Select-Object Name, SamAccountName
 ```
 
-Show all AD Enterprise Admins
+**Show all AD Enterprise Admins**
 ```
 Get-ADGroupMember -Identity "Enterprise Admins" | Select-Object Name, SamAccountName
 ```
