@@ -27,6 +27,22 @@ Get-ADGroupMember -Identity "Domain Admins" | Select-Object Name, SamAccountName
 Get-ADGroupMember -Identity "Enterprise Admins" | Select-Object Name, SamAccountName
 ```
 
+### Problems Encountered and Lessons Learned
+
+**Fully Qualified Domain Name**
+
+When installing vCenter, I left the Fully Qualified Domain Name blank because it was abreviated to FQDN. DO NOT DO THIS.
+
+Because of this, I could not join it to the domain. It sounds obvious now but this was my first time doing this and it was listed as optional and since I didn't know what "FQDN" was, I left it blank.
+
+From now on, if I do not know what something is I will research it even if it says "optional".
+
+**vCenter Restarts**
+
+Due to the long time it takes for vCenter to restart, you should try minimizing this by doing as much as you can per restart.
+
+For example, I restarted twice to add it to the domain and then again to add the domain as an Identity Source
+
 ## Lab Process
 
 <img width="991" height="616" alt="{B6562E33-C790-43C2-A51F-775F8CE93F6B}" src="https://github.com/user-attachments/assets/cfa8f924-d738-40b4-b2c6-7745fe57d41d" />
