@@ -4,3 +4,5 @@
 ### [[Milestone 1 - Hypervisor Setup]]
 
 ### [[Milestone 2 - AD, vCenter, and SSO]]
+
+### [[Milestone 3 - Additional Networks & Services]]
