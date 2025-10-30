@@ -8,3 +8,11 @@
 ### [[Milestone 3 - Additional Networks & Services]]
 
 ### [[Milestone 4 - Nested Virtualization and Templates]]
+
+### [[Milestone 5.1 - Automation with pyVmomi]]
+
+### [[Milestone 5.2 - More Automation]]
+
+### [[Milestone 6 - HyperV]]
+
+### [[Milestone 7 - HyperV Linked Clones and Automation]]
