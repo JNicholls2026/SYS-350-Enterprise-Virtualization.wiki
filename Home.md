@@ -6,3 +6,5 @@
 ### [[Milestone 2 - AD, vCenter, and SSO]]
 
 ### [[Milestone 3 - Additional Networks & Services]]
+
+### [[Milestone 4 - Nested Virtualization and Templates]]
