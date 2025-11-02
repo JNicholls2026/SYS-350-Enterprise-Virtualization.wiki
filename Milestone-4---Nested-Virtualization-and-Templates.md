@@ -43,3 +43,32 @@ From vCenter - Deploy OVF Template (This will create a new VM from the Template)
 ### 4. Add these nested hypervisors to your datacenter.
 
 Right click your datacenter > Add Host
+
+## Creating Templates
+
+### 1. Create New Virtual Machine
+
+### 2. Setup up Base Username
+
+### 3. Install vm tools and perl
+
+```
+sudo apt install open-vm-tools
+```
+
+```
+sudo apt install perl
+```
+
+### 4. Reboot system to fully install vm tools
+
+### 5. Confirm install
+
+### 6. Power Down VM
+
+### 7. Convert to Template
+
+Right Click VM
+
+   Template > Convert to Template
+## Deploying Templates
