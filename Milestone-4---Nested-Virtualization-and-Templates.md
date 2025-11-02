@@ -1,4 +1,4 @@
-## Making Nested ESXi
+# Making Nested ESXi
 
 ### 1. Make PTR Records before starting
 
@@ -44,7 +44,7 @@ From vCenter - Deploy OVF Template (This will create a new VM from the Template)
 
 Right click your datacenter > Add Host
 
-## Creating Templates
+# Creating Templates
 
 ### 1. Create New Virtual Machine
 
