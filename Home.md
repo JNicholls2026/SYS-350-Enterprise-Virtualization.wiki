@@ -9,9 +9,7 @@
 
 ### [[Milestone 4 - Nested Virtualization and Templates]]
 
-### [[Milestone 5.1 - Automation with pyVmomi]]
-
-### [[Milestone 5.2 - More Automation]]
+### [[Milestone 5 - Automation with pyVmomi]]
 
 ### [[Milestone 6 - HyperV]]
 
