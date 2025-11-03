@@ -22,3 +22,4 @@ I would write each menus option, as seen in the main file, in a seperate script.
 
 This is a very doable and clean way to do it, I was just unable to get it working.
 
+### I will likely practice this after this class concludes and update here:
