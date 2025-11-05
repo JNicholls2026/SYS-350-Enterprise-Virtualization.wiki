@@ -94,7 +94,7 @@ I used a USB for this process. I put the ISOs on it and plugged it into my serve
 
 4. Bypass Network Config
 
-Shift F10
+   Shift F10
 ```
 oobe\bypassnro
 ```
